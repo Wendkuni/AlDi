@@ -1,0 +1,27 @@
+# Fichiers d'environnement
+.env
+.env.local
+.env.*.local
+
+# Configuration privée
+lib/core/constants/private_keys.dart
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.temp
+
+# Dépendances
+node_modules/
+
+# Fichiers de sauvegarde
+*~
+*.swp
+*.swo
